@@ -1,0 +1,287 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		48C1FF032FA6434E008B8768 /* PracticeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48C1FF022FA6434E008B8768 /* PracticeApp.swift */; };
+		48C1FF052FA6434E008B8768 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 48C1FF042FA6434E008B8768 /* README.md */; };
+		48C1FF072FA6434E008B8768 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 48C1FF062FA6434E008B8768 /* Assets.xcassets */; };
+		48C1FF0A2FA6434E008B8768 /* Power.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48C1FF092FA6434E008B8768 /* Power.swift */; };
+		48C1FF0D2FA6434E008B8768 /* PowersListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48C1FF0C2FA6434E008B8768 /* PowersListViewModel.swift */; };
+		48C1FF102FA6434E008B8768 /* PowersListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48C1FF0F2FA6434E008B8768 /* PowersListView.swift */; };
+		48C1FF122FA6434E008B8768 /* PowerItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48C1FF112FA6434E008B8768 /* PowerItemView.swift */; };
+		48C1FF142FA6434E008B8768 /* RELEASE.md in Resources */ = {isa = PBXBuildFile; fileRef = 48C1FF132FA6434E008B8768 /* RELEASE.md */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		48C1FEFF2FA6434E008B8768 /* Practice.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Practice.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		48C1FF022FA6434E008B8768 /* PracticeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeApp.swift; sourceTree = "<group>"; };
+		48C1FF042FA6434E008B8768 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		48C1FF062FA6434E008B8768 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		48C1FF092FA6434E008B8768 /* Power.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Power.swift; sourceTree = "<group>"; };
+		48C1FF0C2FA6434E008B8768 /* PowersListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowersListViewModel.swift; sourceTree = "<group>"; };
+		48C1FF0F2FA6434E008B8768 /* PowersListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowersListView.swift; sourceTree = "<group>"; };
+		48C1FF112FA6434E008B8768 /* PowerItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerItemView.swift; sourceTree = "<group>"; };
+		48C1FF132FA6434E008B8768 /* RELEASE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = RELEASE.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		48C1FEFC2FA6434E008B8768 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		48C1FEF62FA6434E008B8768 = {
+			isa = PBXGroup;
+			children = (
+				48C1FF012FA6434E008B8768 /* Practice */,
+				48C1FF002FA6434E008B8768 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		48C1FF002FA6434E008B8768 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				48C1FEFF2FA6434E008B8768 /* Practice.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		48C1FF012FA6434E008B8768 /* Practice */ = {
+			isa = PBXGroup;
+			children = (
+				48C1FF022FA6434E008B8768 /* PracticeApp.swift */,
+				48C1FF042FA6434E008B8768 /* README.md */,
+				48C1FF062FA6434E008B8768 /* Assets.xcassets */,
+				48C1FF132FA6434E008B8768 /* RELEASE.md */,
+				48C1FF082FA6434E008B8768 /* Model */,
+				48C1FF0B2FA6434E008B8768 /* ViewModels */,
+				48C1FF0E2FA6434E008B8768 /* Views */,
+			);
+			path = Practice;
+			sourceTree = "<group>";
+		};
+		48C1FF082FA6434E008B8768 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				48C1FF092FA6434E008B8768 /* Power.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		48C1FF0B2FA6434E008B8768 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				48C1FF0C2FA6434E008B8768 /* PowersListViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		48C1FF0E2FA6434E008B8768 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				48C1FF0F2FA6434E008B8768 /* PowersListView.swift */,
+				48C1FF112FA6434E008B8768 /* PowerItemView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		48C1FEFE2FA6434E008B8768 /* Practice */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 48C1FF152FA6434E008B8768 /* Build configuration list for PBXNativeTarget "Practice" */;
+			buildPhases = (
+				48C1FEFB2FA6434E008B8768 /* Sources */,
+				48C1FEFC2FA6434E008B8768 /* Frameworks */,
+				48C1FEFD2FA6434E008B8768 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Practice;
+			packageProductDependencies = (
+			);
+			productName = Practice;
+			productReference = 48C1FEFF2FA6434E008B8768 /* Practice.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		48C1FEF72FA6434E008B8768 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					48C1FEFE2FA6434E008B8768 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+				};
+			};
+			buildConfigurationList = 48C1FEFA2FA6434E008B8768 /* Build configuration list for PBXProject "Practice" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 48C1FEF62FA6434E008B8768;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 48C1FF002FA6434E008B8768 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				48C1FEFE2FA6434E008B8768 /* Practice */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		48C1FEFD2FA6434E008B8768 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				48C1FF142FA6434E008B8768 /* RELEASE.md in Resources */,
+				48C1FF072FA6434E008B8768 /* Assets.xcassets in Resources */,
+				48C1FF052FA6434E008B8768 /* README.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		48C1FEFB2FA6434E008B8768 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				48C1FF032FA6434E008B8768 /* PracticeApp.swift in Sources */,
+				48C1FF0A2FA6434E008B8768 /* Power.swift in Sources */,
+				48C1FF102FA6434E008B8768 /* PowersListView.swift in Sources */,
+				48C1FF0D2FA6434E008B8768 /* PowersListViewModel.swift in Sources */,
+				48C1FF122FA6434E008B8768 /* PowerItemView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		48C1FEF82FA6434E008B8768 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Debug;
+		};
+		48C1FEF92FA6434E008B8768 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = YES;
+			};
+			name = Release;
+		};
+		48C1FF162FA6434E008B8768 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 4UG443984D;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ca.on.lcs.Practice;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		48C1FF172FA6434E008B8768 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 4UG443984D;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ca.on.lcs.Practice;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		48C1FEFA2FA6434E008B8768 /* Build configuration list for PBXProject "Practice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				48C1FEF82FA6434E008B8768 /* Debug */,
+				48C1FEF92FA6434E008B8768 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		48C1FF152FA6434E008B8768 /* Build configuration list for PBXNativeTarget "Practice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				48C1FF162FA6434E008B8768 /* Debug */,
+				48C1FF172FA6434E008B8768 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 48C1FEF72FA6434E008B8768 /* Project object */;
+}
