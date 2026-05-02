@@ -29,8 +29,19 @@ struct Power: Identifiable {
     // Computed properties calculate or derive a value using stored properties
     
     // The base of the power, with trailing zeroes trimmed
+    
+  
+    
     var formattedBase: String {
-        return base.formatted()
+        
+        if base >= 0 {
+            return base.formatted()
+            }
+        else{
+            return ("(\( base.formatted()))")
+        }
+        
+        
     }
     
     // The result of evaluating the power
@@ -41,14 +52,21 @@ struct Power: Identifiable {
         
         // Repeatedly multiply the base by itself
         // as many more times as needed
-        for _ in 1...exponent {
-            solution *= base
+        
+        if exponent == 0 {
+            solution = base / base
         }
-        
-        // Return the solution
-        return solution
-        
-    }
+        else{
+            
+            for _ in 1...exponent {
+                solution *= base
+            }
+        }
+            // Return the solution
+            return solution
+       
+        }
+    
     
     // The result of evaluating the power, with trailing zeroes trimmed
     var formattedResult: String {
